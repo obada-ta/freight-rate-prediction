@@ -1,0 +1,14 @@
+inputs/
+outputs/
+private_reference/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+*.pkl
+*.cbm
+*.joblib
+*.png
+*.pdf
+*.docx
+*.executed.ipynb
